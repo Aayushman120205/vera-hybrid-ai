@@ -1,0 +1,166 @@
+{
+  "mode": "mock_provider",
+  "official_score": null,
+  "deterministic": {
+    "warmup": {
+      "category": 5,
+      "merchant": 50,
+      "customer": 200,
+      "trigger": 0
+    },
+    "context_counts": {
+      "category": 5,
+      "merchant": 50,
+      "customer": 200,
+      "trigger": 100
+    },
+    "tick_latency": {
+      "n": 13,
+      "mean_ms": 5.564,
+      "p95_ms": 25.255,
+      "p99_ms": 25.255,
+      "max_ms": 25.255
+    },
+    "push_latency": {
+      "n": 355,
+      "mean_ms": 1.634,
+      "p95_ms": 3.021,
+      "p99_ms": 6.103,
+      "max_ms": 7.001
+    },
+    "unique_actions": 39,
+    "customer_actions": 4,
+    "replay": [
+      {
+        "user": "Every rupee is spoken for this month",
+        "result": {
+          "action": "send",
+          "body": "I can help with checklist for patient enquiries. Which detail would you like to clarify?",
+          "cta": "open_ended",
+          "rationale": "Clarification rather than assuming commitment."
+        }
+      },
+      {
+        "user": "What can I check?",
+        "result": {
+          "action": "send",
+          "body": "Bharat Dental Care’s profile calls fell 50% over 7 days. 30-day profile calls: 4 vs category average 12. Your Google profile is unverified. 1) Check clinic hours and contact details. 2) Review treatment and appointment information. 3) Compare the same metric over the next and previous seven days. Prioritize Google profile verification. These are checks, not a confirmed cause.",
+          "cta": "none",
+          "rationale": "Answers with relevant context and actionable next step; no requalification."
+        }
+      },
+      {
+        "user": "Yes, please send it",
+        "result": {
+          "action": "send",
+          "body": "1) Check clinic hours and contact details. 2) Review treatment and appointment information. 3) Compare the same metric over the next and previous seven days. Prioritize Google profile verification. These are checks, not a confirmed cause.",
+          "cta": "none",
+          "rationale": "Delivered the specific promised next step immediately, without claiming external execution."
+        }
+      },
+      {
+        "user": "What is the source?",
+        "result": {
+          "action": "send",
+          "body": "Bharat Dental Care’s profile calls fell 50% over 7 days. 30-day profile calls: 4 vs category average 12. Your Google profile is unverified. 1) Check clinic hours and contact details. 2) Review treatment and appointment information. 3) Compare the same metric over the next and previous seven days. Prioritize Google profile verification. These are checks, not a confirmed cause.",
+          "cta": "none",
+          "rationale": "Answers with relevant context and actionable next step; no requalification."
+        }
+      },
+      {
+        "user": "Thanks",
+        "result": {
+          "action": "end",
+          "rationale": "Recipient declined or finished; no further nudges."
+        }
+      }
+    ],
+    "runtime_stats": {}
+  },
+  "hybrid": {
+    "warmup": {
+      "category": 5,
+      "merchant": 50,
+      "customer": 200,
+      "trigger": 0
+    },
+    "context_counts": {
+      "category": 5,
+      "merchant": 50,
+      "customer": 200,
+      "trigger": 100
+    },
+    "tick_latency": {
+      "n": 13,
+      "mean_ms": 20.68,
+      "p95_ms": 70.68,
+      "p99_ms": 70.68,
+      "max_ms": 70.68
+    },
+    "push_latency": {
+      "n": 355,
+      "mean_ms": 1.545,
+      "p95_ms": 2.821,
+      "p99_ms": 4.76,
+      "max_ms": 7.697
+    },
+    "unique_actions": 39,
+    "customer_actions": 4,
+    "replay": [
+      {
+        "user": "Every rupee is spoken for this month",
+        "result": {
+          "action": "send",
+          "body": "I understand. No need to commit to paid advertising now. Start by checking listing details, service information and profile verification. These checks do not require an advertising commitment.",
+          "cta": "none",
+          "rationale": "Acknowledges budget concern; suggests no-ad-spend checks."
+        }
+      },
+      {
+        "user": "What can I check?",
+        "result": {
+          "action": "send",
+          "body": "I understand. Bharat Dental Care’s profile calls fell 50% over 7 days. 30-day profile calls: 4 vs category average 12. Your Google profile is unverified. 1) Check clinic hours and contact details. 2) Review treatment and appointment information. 3) Compare the same metric over the next and previous seven days. Prioritize Google profile verification. These are checks, not a confirmed cause.",
+          "cta": "none",
+          "rationale": "Answers with relevant context and actionable next step; no requalification."
+        }
+      },
+      {
+        "user": "Yes, please send it",
+        "result": {
+          "action": "send",
+          "body": "1) Check clinic hours and contact details. 2) Review treatment and appointment information. 3) Compare the same metric over the next and previous seven days. Prioritize Google profile verification. These are checks, not a confirmed cause.",
+          "cta": "none",
+          "rationale": "Delivered the specific promised next step immediately, without claiming external execution."
+        }
+      },
+      {
+        "user": "What is the source?",
+        "result": {
+          "action": "send",
+          "body": "I understand. Bharat Dental Care’s profile calls fell 50% over 7 days. 30-day profile calls: 4 vs category average 12. Your Google profile is unverified. 1) Check clinic hours and contact details. 2) Review treatment and appointment information. 3) Compare the same metric over the next and previous seven days. Prioritize Google profile verification. These are checks, not a confirmed cause.",
+          "cta": "none",
+          "rationale": "Answers with relevant context and actionable next step; no requalification."
+        }
+      },
+      {
+        "user": "Thanks",
+        "result": {
+          "action": "end",
+          "rationale": "Recipient declined or finished; no further nudges."
+        }
+      }
+    ],
+    "runtime_stats": {
+      "calls": 38,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "valid_plans": 38,
+      "hybrid_messages": 35,
+      "hybrid_replies": 3
+    }
+  },
+  "paired_message_count": 39,
+  "changed_message_count": 35,
+  "notes": "Mock outputs only demonstrate orchestration and guardrails; no real model quality, API latency or cost can be inferred."
+}

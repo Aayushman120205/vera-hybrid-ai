@@ -1,0 +1,396 @@
+{
+  "dataset_counts": {
+    "category": 5,
+    "merchant": 50,
+    "customer": 200,
+    "trigger": 100
+  },
+  "observed_kinds": 26,
+  "implemented_observed_kinds": 26,
+  "baseline_send": 4,
+  "new_send": 44,
+  "baseline_canonical": 1,
+  "new_canonical": 19,
+  "customer_send": 6,
+  "per_kind": {
+    "research_digest": {
+      "send": 6
+    },
+    "regulation_change": {
+      "send": 1
+    },
+    "recall_due": {
+      "send": 1,
+      "consent_scope_missing": 4,
+      "consent_missing_or_revoked": 1
+    },
+    "perf_dip": {
+      "send": 4,
+      "no_observed_decline": 2
+    },
+    "renewal_due": {
+      "send": 2,
+      "renewal_not_due": 4
+    },
+    "festival_upcoming": {
+      "send": 1,
+      "festival_evidence_missing": 5
+    },
+    "wedding_package_followup": {
+      "send": 1
+    },
+    "curious_ask_due": {
+      "send": 6
+    },
+    "winback_eligible": {
+      "send": 1
+    },
+    "ipl_match_today": {
+      "send": 1
+    },
+    "review_theme_emerged": {
+      "send": 1,
+      "review_pattern_missing": 5
+    },
+    "milestone_reached": {
+      "send": 1,
+      "milestone_evidence_missing": 5
+    },
+    "active_planning_intent": {
+      "send": 2
+    },
+    "seasonal_perf_dip": {
+      "send": 1
+    },
+    "customer_lapsed_hard": {
+      "send": 1
+    },
+    "trial_followup": {
+      "send": 1,
+      "consent_scope_missing": 4,
+      "consent_missing_or_revoked": 1
+    },
+    "supply_alert": {
+      "send": 1
+    },
+    "chronic_refill_due": {
+      "send": 1,
+      "consent_scope_missing": 4,
+      "consent_missing_or_revoked": 1
+    },
+    "category_seasonal": {
+      "send": 1
+    },
+    "gbp_unverified": {
+      "send": 1
+    },
+    "cde_opportunity": {
+      "send": 1
+    },
+    "competitor_opened": {
+      "send": 1,
+      "competitor_evidence_missing": 5
+    },
+    "perf_spike": {
+      "send": 5,
+      "no_observed_increase": 1
+    },
+    "dormant_with_vera": {
+      "send": 1,
+      "dormancy_not_established": 5
+    },
+    "customer_lapsed_soft": {
+      "customer_not_lapsed": 4,
+      "send": 1
+    },
+    "appointment_tomorrow": {
+      "consent_scope_missing": 4,
+      "consent_missing_or_revoked": 1
+    }
+  },
+  "reasons": {
+    "send": 44,
+    "no_observed_decline": 2,
+    "no_observed_increase": 1,
+    "milestone_evidence_missing": 5,
+    "dormancy_not_established": 5,
+    "review_pattern_missing": 5,
+    "competitor_evidence_missing": 5,
+    "festival_evidence_missing": 5,
+    "consent_scope_missing": 16,
+    "consent_missing_or_revoked": 4,
+    "customer_not_lapsed": 4,
+    "renewal_not_due": 4
+  },
+  "canonical": [
+    {
+      "test_id": "T01",
+      "kind": "active_planning_intent",
+      "result": "send",
+      "baseline_send": false,
+      "body": "Suresh, Picking up your corporate bulk thali package plan for Mylari South Indian Cafe. Use Weekday Lunch Thali @ ₹149 as the existing reference, not a new quoted price. Draft: a weekday group lunch menu, per-person quote after headcount, order cut-off, delivery radius and minimum order to confirm. Start with one office pilot. Want me to prepare a refined rollout plan? Reply YES."
+    },
+    {
+      "test_id": "T02",
+      "kind": "active_planning_intent",
+      "result": "send",
+      "baseline_send": false,
+      "body": "Padma, Picking up your kids yoga summer camp plan for Zen Yoga Studio. Use First Month @ ₹499 as the existing reference, not a new quoted price. Draft: a beginner-friendly program with an instructor, age-appropriate activities, small groups, trial class, parent/participant consent as appropriate and a timetable to confirm. Pilot before setting fees. Want me to prepare a refined rollout plan? Reply YES."
+    },
+    {
+      "test_id": "T03",
+      "kind": "appointment_tomorrow",
+      "result": "consent_scope_missing",
+      "baseline_send": false,
+      "body": ""
+    },
+    {
+      "test_id": "T04",
+      "kind": "appointment_tomorrow",
+      "result": "consent_scope_missing",
+      "baseline_send": false,
+      "body": ""
+    },
+    {
+      "test_id": "T05",
+      "kind": "category_seasonal",
+      "result": "send",
+      "baseline_send": false,
+      "body": "Ramesh, Multi-pharmacy aggregate Apr 2026: Summer demand shift: ORS, sunscreen, anti-fungal up 40%; cold/cough down 60%. For Apollo Health Plus Pharmacy, move ORS + sunscreen to counter visibility; cold/cough to back shelf. Would a source summary and practical next step help? Reply YES."
+    },
+    {
+      "test_id": "T06",
+      "kind": "cde_opportunity",
+      "result": "send",
+      "baseline_send": false,
+      "body": "Dr. Meera, IDA Delhi chapter calendar: IDA Delhi: Digital impressions — 2026 state of the art. For Dr. Meera's Dental Clinic, free for IDA members; ₹500 for non-members. Listed event: 2026-05-02 (2 credits). Reply YES and I’ll share a source summary and practical next step."
+    },
+    {
+      "test_id": "T07",
+      "kind": "chronic_refill_due",
+      "result": "send",
+      "baseline_send": false,
+      "body": "नमस्ते, Apollo Health Plus Pharmacy की ओर से। 2026-04-28 के लिए दवा दोबारा लेने का रिमाइंडर है। यदि मौजूदा प्रिस्क्रिप्शन के अनुसार दवा की उपलब्धता और कीमत की जानकारी चाहिए, तो फार्मेसी से पुष्टि करें। क्या हम आपकी मदद करें? YES भेजें।"
+    },
+    {
+      "test_id": "T08",
+      "kind": "chronic_refill_due",
+      "result": "consent_scope_missing",
+      "baseline_send": false,
+      "body": ""
+    },
+    {
+      "test_id": "T09",
+      "kind": "competitor_opened",
+      "result": "send",
+      "baseline_send": false,
+      "body": "Dr. Meera, Smile Studio opened 1.3 km away with Dental Cleaning @ ₹199. Your active offer: Dental Cleaning @ ₹299. Would a positioning draft help? Reply YES."
+    },
+    {
+      "test_id": "T10",
+      "kind": "competitor_opened",
+      "result": "competitor_evidence_missing",
+      "baseline_send": false,
+      "body": ""
+    },
+    {
+      "test_id": "T11",
+      "kind": "curious_ask_due",
+      "result": "send",
+      "baseline_send": false,
+      "body": "Lakshmi, Studio11 Family Salon recorded 62 profile calls in 30 days. Your current listed offer is Haircut @ ₹99. Your answer will help me tailor a service-specific listing draft. Which service is getting the most repeat bookings this week?"
+    },
+    {
+      "test_id": "T12",
+      "kind": "curious_ask_due",
+      "result": "send",
+      "baseline_send": false,
+      "body": "Suresh, Mylari South Indian Cafe recorded 88 profile calls in 30 days. Your current listed offer is Weekday Lunch Thali @ ₹149. I can prepare a service-specific listing draft from your answer. Which dish or meal slot is customers’ first choice this week?"
+    },
+    {
+      "test_id": "T13",
+      "kind": "customer_lapsed_hard",
+      "result": "send",
+      "baseline_send": false,
+      "body": "Hi Rashmi, PowerHouse Fitness here. It’s been 57 days since your last visit. You’re welcome back whenever you feel ready, no pressure. Current listed offer: 3 FREE Trial Classes. Would you like us to get details for your next visit? Reply YES."
+    },
+    {
+      "test_id": "T14",
+      "kind": "customer_lapsed_soft",
+      "result": "customer_not_lapsed",
+      "baseline_send": false,
+      "body": ""
+    },
+    {
+      "test_id": "T15",
+      "kind": "customer_lapsed_soft",
+      "result": "customer_not_lapsed",
+      "baseline_send": false,
+      "body": ""
+    },
+    {
+      "test_id": "T16",
+      "kind": "dormant_with_vera",
+      "result": "send",
+      "baseline_send": false,
+      "body": "Anjali, It’s been 38 days since we last heard from Glamour Lounge Spa & Salon. I can tailor the next update to actual customer demand. One quick question before I draft your next post: Which service is getting the most repeat bookings this week?"
+    },
+    {
+      "test_id": "T17",
+      "kind": "dormant_with_vera",
+      "result": "dormancy_not_established",
+      "baseline_send": false,
+      "body": ""
+    },
+    {
+      "test_id": "T18",
+      "kind": "festival_upcoming",
+      "result": "send",
+      "baseline_send": false,
+      "body": "Lakshmi, Diwali is listed for 2026-10-31. For Studio11 Family Salon, plan repeat-service bookings around the event. Existing offer: Haircut @ ₹99 (keep its terms). Want me to prepare an event-specific draft? Reply YES."
+    },
+    {
+      "test_id": "T19",
+      "kind": "festival_upcoming",
+      "result": "festival_evidence_missing",
+      "baseline_send": false,
+      "body": ""
+    },
+    {
+      "test_id": "T20",
+      "kind": "gbp_unverified",
+      "result": "send",
+      "baseline_send": false,
+      "body": "Vikas, Sunrise Medicos’s Google Business Profile is unverified. Sunrise Medicos recorded 14 profile calls in 30 days. Verification is worth completing before changing your listing. Would verification steps help? Reply YES."
+    },
+    {
+      "test_id": "T21",
+      "kind": "ipl_match_today",
+      "result": "send",
+      "baseline_send": false,
+      "body": "Suresh, DC vs MI at Arun Jaitley Stadium on 2026-04-26. SK Pizza Junction: magicpin order data, Apr 2026 reports Saturday IPL matches shift orders to home-watch parties; restaurant covers down 12% vs Saturday average. Weeknight matches drive +18% covers. Adjust promo days accordingly. Keep Buy 1 Pizza Get 1 Free (Tue-Thu) within its stated terms. Want me to prepare an event-specific draft? Reply YES."
+    },
+    {
+      "test_id": "T22",
+      "kind": "milestone_reached",
+      "result": "send",
+      "baseline_send": false,
+      "body": "Suresh, Mylari South Indian Cafe has 145 reviews — just 5 short of 150. Worth recognizing genuine customer feedback without incentives. Want me to prepare a short thank-you post? Reply YES."
+    },
+    {
+      "test_id": "T23",
+      "kind": "milestone_reached",
+      "result": "milestone_evidence_missing",
+      "baseline_send": false,
+      "body": ""
+    },
+    {
+      "test_id": "T24",
+      "kind": "perf_dip",
+      "result": "send",
+      "baseline_send": true,
+      "body": "Dr. Bharat, Bharat Dental Care’s profile calls fell 50% over 7 days. 30-day profile calls: 4 vs category average 12. Your Google profile is unverified. Would a checklist for patient enquiries help? Reply YES."
+    },
+    {
+      "test_id": "T25",
+      "kind": "perf_dip",
+      "result": "no_observed_decline",
+      "baseline_send": false,
+      "body": ""
+    },
+    {
+      "test_id": "T26",
+      "kind": "perf_spike",
+      "result": "send",
+      "baseline_send": false,
+      "body": "Padma, Zen Yoga Studio’s profile calls rose 15% over 7 days. 30-day profile calls: 18 vs category average 18. The trigger suggests kids yoga post as a possible driver, not a proven cause. Want me to prepare a plan to sustain membership enquiries? Reply YES."
+    },
+    {
+      "test_id": "T27",
+      "kind": "perf_spike",
+      "result": "send",
+      "baseline_send": false,
+      "body": "Vikas, Sunrise Medicos’s profile calls rose 5% over 7 days. 30-day profile calls: 14 vs category average 22. Your Google profile is unverified. Want me to prepare a plan to sustain pharmacy enquiries? Reply YES."
+    },
+    {
+      "test_id": "T28",
+      "kind": "recall_due",
+      "result": "send",
+      "baseline_send": false,
+      "body": "Namaste Priya — Dr. Meera's Dental Clinic yahan. Aapka 6 month cleaning reminder 2026-11-12 ke liye listed hai. Listed options: 05 Nov, 6:00 PM or 06 Nov, 5:00 PM. Current listed offer: Dental Cleaning @ ₹299. Suitable appointment chahiye? YES bhejein."
+    },
+    {
+      "test_id": "T29",
+      "kind": "recall_due",
+      "result": "consent_scope_missing",
+      "baseline_send": false,
+      "body": ""
+    },
+    {
+      "test_id": "T30",
+      "kind": "regulation_change",
+      "result": "send",
+      "baseline_send": false,
+      "body": "Dr. Meera, Dental Council of India circular 2026-11-04: DCI revised radiograph dose limits effective 2026-12-15. Maximum dose per IOPA exposure drops from 1.5 mSv to 1.0 mSv. For Dr. Meera's Dental Clinic, audit your X-ray setup before Dec 15; document E-speed or RVG in your SOPs. Want me to prepare a source summary and practical next step? Reply YES."
+    }
+  ],
+  "baseline_compose_latency": {
+    "mean_ms": 0.011,
+    "p95_ms": 0.019,
+    "max_ms": 0.66,
+    "n": 100
+  },
+  "compose_latency": {
+    "mean_ms": 0.202,
+    "p95_ms": 0.582,
+    "max_ms": 4.748,
+    "n": 100
+  },
+  "context_push_engine_latency": {
+    "mean_ms": 2.015,
+    "p95_ms": 3.85,
+    "max_ms": 17.215,
+    "n": 355
+  },
+  "tick_engine_latency": {
+    "mean_ms": 4.212,
+    "p95_ms": 11.118,
+    "max_ms": 11.118,
+    "n": 13
+  },
+  "full_tick_unique_actions": 44,
+  "full_tick_customer_actions": 6,
+  "tick_last_reasons": {
+    "trigger_already_sent": 43,
+    "no_observed_decline": 2,
+    "no_observed_increase": 1,
+    "milestone_evidence_missing": 5,
+    "dormancy_not_established": 5,
+    "review_pattern_missing": 5,
+    "competitor_evidence_missing": 5,
+    "festival_evidence_missing": 5,
+    "consent_scope_missing": 16,
+    "consent_missing_or_revoked": 4,
+    "customer_not_lapsed": 4,
+    "renewal_not_due": 4
+  },
+  "unexpected_errors": [],
+  "before_after": {
+    "trg_004_perf_dip_bharat": {
+      "before": "Dr. Bharat, Bharat Dental Care’s profile calls fell 50% over the last 7 days. Your 30-day profile calls: 4 vs category average 12. Your Google profile is also unverified. Reply YES for a short patient enquiry checklist, or STOP to skip.",
+      "after": "Dr. Bharat, Bharat Dental Care’s profile calls fell 50% over 7 days. 30-day profile calls: 4 vs category average 12. Your Google profile is unverified. Would a checklist for patient enquiries help? Reply YES."
+    },
+    "trg_001_research_digest_dentists": {
+      "before": null,
+      "after": "Dr. Meera, JIDA Oct 2026, p.14: Multi-center Indian trial shows 38% lower caries recurrence with 3-month vs 6-month recall in adults with active decay history. No effect in low-risk patients (trial size: 2100). Your clinic has 124 recorded high-risk adults; worth reviewing relevance to that cohort. Want me to prepare a source summary and practical next step? Reply YES."
+    },
+    "trg_002_compliance_dci_radiograph": {
+      "before": null,
+      "after": "Dr. Meera, Dental Council of India circular 2026-11-04: DCI revised radiograph dose limits effective 2026-12-15. Maximum dose per IOPA exposure drops from 1.5 mSv to 1.0 mSv. For Dr. Meera's Dental Clinic, audit your X-ray setup before Dec 15; document E-speed or RVG in your SOPs. Want me to prepare a source summary and practical next step? Reply YES."
+    },
+    "trg_003_recall_due_priya": {
+      "before": null,
+      "after": "Namaste Priya — Dr. Meera's Dental Clinic yahan. Aapka 6 month cleaning reminder 2026-11-12 ke liye listed hai. Listed options: 05 Nov, 6:00 PM or 06 Nov, 5:00 PM. Current listed offer: Dental Cleaning @ ₹299. Suitable appointment chahiye? YES bhejein."
+    }
+  }
+}

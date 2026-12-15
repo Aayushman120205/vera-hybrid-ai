@@ -1,0 +1,17 @@
+Name              Stmts   Miss  Cover
+-------------------------------------
+ai/__init__.py        0      0   100%
+ai/config.py         25      1    96%
+ai/planner.py        68      5    93%
+ai/providers.py      32      0   100%
+ai/runtime.py        60      1    98%
+bot.py              234      8    97%
+composer.py         252     14    94%
+conversation.py      53      1    98%
+intent.py            45      0   100%
+language.py          99     14    86%
+storage.py           20      1    95%
+templates.py         13      2    85%
+temporal.py          54      1    98%
+-------------------------------------
+TOTAL               955     48    95%

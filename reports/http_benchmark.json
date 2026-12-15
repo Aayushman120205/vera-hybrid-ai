@@ -1,0 +1,9 @@
+{
+  "requests": 100,
+  "workers": 10,
+  "success": 100,
+  "mean_ms": 55.673,
+  "p95_ms": 94.276,
+  "max_ms": 142.65,
+  "note": "In-process ASGI test client, 50 health and 50 tick calls, concurrent burst; not public network latency."
+}

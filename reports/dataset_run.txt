@@ -1,0 +1,5 @@
+Reading seeds from /mnt/data/hybrid_work/official/dataset
+Writing to /mnt/data/hybrid_work/official/dataset/expanded
+  Loaded 5 categories, 10 merchant seeds, 15 customer seeds, 25 trigger seeds
+  Expanded to 50 merchants, 200 customers, 100 triggers
+Done. Run: ls /mnt/data/hybrid_work/official/dataset/expanded

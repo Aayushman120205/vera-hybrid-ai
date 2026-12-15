@@ -1,0 +1,49 @@
+{
+  "outbound": {
+    "body": "Dr. Bharat, Bharat Dental Care’s profile calls fell 50% over 7 days. 30-day profile calls: 4 vs category average 12. Your Google profile is unverified. Would a checklist for patient enquiries help?",
+    "cta": "binary_yes_no",
+    "send_as": "vera",
+    "suppression_key": "perf_dip:m_002_bharat_dentist_mumbai:calls:2026-W17",
+    "rationale": "perf_dip: Bharat Dental Care’s profile calls fell 50% over 7 days. 30-day profile calls: 4 vs category average 12. Your Google profile is unverified. Offers checklist for patient enquiries as a low-effort next step; no external action claimed.",
+    "conversation_id": "conv_9bec90c6f7d24b00873a224bad51bb67",
+    "merchant_id": "m_002_bharat_dentist_mumbai",
+    "customer_id": null,
+    "trigger_id": "trg_004_perf_dip_bharat",
+    "template_name": "vera_merchant_three_part_v3",
+    "template_params": [
+      "Dr. Bharat,",
+      "Bharat Dental Care’s profile calls fell 50% over 7 days. 30-day profile calls: 4 vs category average 12. Your Google profile is unverified.",
+      "Would a checklist for patient enquiries help?"
+    ]
+  },
+  "replies": [
+    {
+      "action": "send",
+      "body": "Bharat Dental Care’s profile calls fell 50% over 7 days. The snapshot shows a change, not its cause. 1) Check clinic hours and contact details. 2) Review treatment and appointment information. 3) Compare the same metric over the next and previous seven days. Prioritize Google profile verification. These are checks, not a confirmed cause.",
+      "cta": "none",
+      "rationale": "Separates observed performance from causal hypothesis."
+    },
+    {
+      "action": "send",
+      "body": "There is no confirmed price for this request in the supplied information. The draft is available here; any campaign, offer or subscription pricing must be confirmed separately.",
+      "cta": "none",
+      "rationale": "No invented price."
+    },
+    {
+      "action": "send",
+      "body": "Bharat Dental Care’s profile calls fell 50% over 7 days. 30-day profile calls: 4 vs category average 12. Your Google profile is unverified. 1) Check clinic hours and contact details. 2) Review treatment and appointment information. 3) Compare the same metric over the next and previous seven days. Prioritize Google profile verification. These are checks, not a confirmed cause.",
+      "cta": "none",
+      "rationale": "Answers with relevant context and actionable next step; no requalification."
+    },
+    {
+      "action": "send",
+      "body": "1) Check clinic hours and contact details. 2) Review treatment and appointment information. 3) Compare the same metric over the next and previous seven days. Prioritize Google profile verification. These are checks, not a confirmed cause.",
+      "cta": "none",
+      "rationale": "Delivered the specific promised next step immediately, without claiming external execution."
+    },
+    {
+      "action": "end",
+      "rationale": "Recipient declined or finished; no further nudges."
+    }
+  ]
+}

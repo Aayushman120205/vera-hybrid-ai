@@ -1,0 +1,18 @@
+{
+  "challenge-brief.md": true,
+  "challenge-testing-brief.md": true,
+  "engagement-design.md": true,
+  "engagement-research.md": true,
+  "judge_simulator.py": true,
+  "dataset/customers_seed.json": true,
+  "dataset/merchants_seed.json": true,
+  "dataset/generate_dataset.py": true,
+  "dataset/triggers_seed.json": true,
+  "dataset/categories/dentists.json": true,
+  "dataset/categories/gyms.json": true,
+  "dataset/categories/salons.json": true,
+  "dataset/categories/pharmacies.json": true,
+  "dataset/categories/restaurants.json": true,
+  "examples/api-call-examples.md": true,
+  "examples/case-studies.md": true
+}

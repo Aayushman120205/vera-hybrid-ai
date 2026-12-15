@@ -1,0 +1,3 @@
+No provider request made. Configure AI_MODE, LLM_PROVIDER, LLM_MODEL and LLM_API_KEY.
+
+Exit status: 1

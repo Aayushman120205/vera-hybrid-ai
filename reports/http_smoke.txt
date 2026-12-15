@@ -1,0 +1,9 @@
+/v1/healthz 200
+/v1/metadata 200
+/v1/context category 200
+/v1/context merchant 200
+/v1/context trigger 200
+/v1/tick 200
+/v1/reply 200
+/v1/teardown 200
+Exit status: 0

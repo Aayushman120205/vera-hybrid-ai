@@ -1,0 +1,92 @@
+{
+  "static_counts": {
+    "send": 43,
+    "festival_outside_planning_window": 1,
+    "no_observed_decline": 2,
+    "no_observed_increase": 1,
+    "milestone_evidence_missing": 5,
+    "dormancy_not_established": 5,
+    "review_pattern_missing": 5,
+    "competitor_evidence_missing": 5,
+    "festival_evidence_missing": 5,
+    "consent_scope_missing": 16,
+    "consent_missing_or_revoked": 4,
+    "customer_not_lapsed": 4,
+    "renewal_not_due": 4
+  },
+  "dataset_counts": {
+    "category": 5,
+    "merchant": 50,
+    "customer": 200,
+    "trigger": 100
+  },
+  "observed_kinds": 26,
+  "implemented_observed_kinds": 26,
+  "baseline_send": 4,
+  "new_send": 39,
+  "baseline_canonical": 1,
+  "new_canonical": 18,
+  "live_canonical": 16,
+  "customer_send": 4,
+  "reasons": {
+    "digest_not_yet_published": 2,
+    "recall_service_in_future": 1,
+    "send": 39,
+    "festival_outside_planning_window": 6,
+    "wedding_outside_planning_window": 1,
+    "no_observed_decline": 2,
+    "no_observed_increase": 1,
+    "milestone_evidence_missing": 5,
+    "dormancy_not_established": 5,
+    "review_pattern_missing": 5,
+    "competitor_evidence_missing": 5,
+    "consent_scope_missing": 16,
+    "consent_missing_or_revoked": 4,
+    "customer_not_lapsed": 4,
+    "renewal_not_due": 4
+  },
+  "baseline_compose_latency": {
+    "mean_ms": 0.006,
+    "p95_ms": 0.013,
+    "max_ms": 0.188,
+    "n": 100
+  },
+  "compose_latency": {
+    "mean_ms": 0.095,
+    "p95_ms": 0.382,
+    "max_ms": 1.334,
+    "n": 100
+  },
+  "context_push_engine_latency": {
+    "mean_ms": 1.505,
+    "p95_ms": 2.914,
+    "max_ms": 16.347,
+    "n": 355
+  },
+  "tick_engine_latency": {
+    "mean_ms": 3.941,
+    "p95_ms": 12.975,
+    "max_ms": 12.975,
+    "n": 13
+  },
+  "full_tick_unique_actions": 39,
+  "full_tick_customer_actions": 4,
+  "tick_last_reasons": {
+    "digest_not_yet_published": 2,
+    "recall_service_in_future": 1,
+    "trigger_already_sent": 39,
+    "festival_outside_planning_window": 6,
+    "wedding_outside_planning_window": 1,
+    "no_observed_decline": 2,
+    "no_observed_increase": 1,
+    "milestone_evidence_missing": 5,
+    "dormancy_not_established": 5,
+    "review_pattern_missing": 5,
+    "competitor_evidence_missing": 5,
+    "consent_scope_missing": 16,
+    "consent_missing_or_revoked": 4,
+    "customer_not_lapsed": 4,
+    "renewal_not_due": 4
+  },
+  "unexpected_errors": []
+}

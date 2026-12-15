@@ -1,0 +1,127 @@
+{
+  "n": 20,
+  "v3_correct": 8,
+  "v4_correct": 20,
+  "cases": [
+    {
+      "text": "I am not ready to join",
+      "expected": "negative",
+      "v3": "accept",
+      "v4": "negative"
+    },
+    {
+      "text": "Not sure I want to join",
+      "expected": "objection",
+      "v3": "accept",
+      "v4": "objection"
+    },
+    {
+      "text": "Please reschedule my appointment",
+      "expected": "question",
+      "v3": "uncertain",
+      "v4": "question"
+    },
+    {
+      "text": "Do not stop messaging me",
+      "expected": "question",
+      "v3": "optout",
+      "v4": "question"
+    },
+    {
+      "text": "I don't want to unsubscribe",
+      "expected": "question",
+      "v3": "optout",
+      "v4": "question"
+    },
+    {
+      "text": "Please stop sending me promotional messages",
+      "expected": "promo_optout",
+      "v3": "uncertain",
+      "v4": "promo_optout"
+    },
+    {
+      "text": "No, I actually want to join",
+      "expected": "accept",
+      "v3": "accept",
+      "v4": "accept"
+    },
+    {
+      "text": "Kal bhej dena",
+      "expected": "busy",
+      "v3": "busy",
+      "v4": "busy"
+    },
+    {
+      "text": "Can you tell me the business hours?",
+      "expected": "question",
+      "v3": "question",
+      "v4": "question"
+    },
+    {
+      "text": "I want to understand it first",
+      "expected": "question",
+      "v3": "question",
+      "v4": "question"
+    },
+    {
+      "text": "Yes, but how much does it cost?",
+      "expected": "price",
+      "v3": "price",
+      "v4": "price"
+    },
+    {
+      "text": "No more marketing messages",
+      "expected": "promo_optout",
+      "v3": "negative",
+      "v4": "promo_optout"
+    },
+    {
+      "text": "I don't want to unsubscribe but stop messaging me",
+      "expected": "optout",
+      "v3": "optout",
+      "v4": "optout"
+    },
+    {
+      "text": "Stop sending me promotional messages and stop contacting me",
+      "expected": "optout",
+      "v3": "optout",
+      "v4": "optout"
+    },
+    {
+      "text": "I cannot afford marketing",
+      "expected": "objection",
+      "v3": "uncertain",
+      "v4": "objection"
+    },
+    {
+      "text": "Bhai paise nahi hain abhi marketing ke liye",
+      "expected": "objection",
+      "v3": "negative",
+      "v4": "objection"
+    },
+    {
+      "text": "Haan batao",
+      "expected": "accept",
+      "v3": "question",
+      "v4": "accept"
+    },
+    {
+      "text": "I am not willing to renew",
+      "expected": "negative",
+      "v3": "negative",
+      "v4": "negative"
+    },
+    {
+      "text": "Unsure whether I want to join",
+      "expected": "objection",
+      "v3": "accept",
+      "v4": "objection"
+    },
+    {
+      "text": "Please move my booking",
+      "expected": "question",
+      "v3": "uncertain",
+      "v4": "question"
+    }
+  ]
+}
